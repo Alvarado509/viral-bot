@@ -1,0 +1,12 @@
+{
+  "name": "viral-intelligence-bot",
+  "version": "1.0.0",
+  "description": "Viral Intelligence AI Telegram Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
